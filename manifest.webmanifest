@@ -1,0 +1,17 @@
+{
+  "name": "月抛模拟器 3.0 · Midnight Gamble",
+  "short_name": "月抛模拟器",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07060a",
+  "theme_color": "#07060a",
+  "icons": [
+    {
+      "src": "./og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
